@@ -1,6 +1,6 @@
 // Builds the unpacked Chrome extension into dist-ext/.
 import { build } from 'vite';
-import { readFile, writeFile, copyFile, mkdir, rm, access } from 'node:fs/promises';
+import { readFile, writeFile, copyFile, cp, mkdir, rm, access } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -33,7 +33,8 @@ const wrapped =
 await writeFile(join(out, 'inject.js'), wrapped);
 await rm(join(out, 'inject-core.js'));
 
-for (const f of ['manifest.json', 'bridge.js', 'popup.html', 'popup.js']) await copyFile(r('extension', f), join(out, f));
+for (const f of ['manifest.json', 'bridge.js', 'popup.html', 'popup.js', 'THIRD_PARTY_NOTICES.txt']) await copyFile(r('extension', f), join(out, f));
+await cp(r('extension', 'icons'), join(out, 'icons'), { recursive: true });
 await mkdir(join(out, 'models'), { recursive: true });
 await mkdir(join(out, 'wasm'), { recursive: true });
 for (const f of ['gesture_recognizer.task', 'selfie_segmenter.tflite', 'blaze_face_short_range.tflite']) await copyFile(r('public', 'models', f), join(out, 'models', f));

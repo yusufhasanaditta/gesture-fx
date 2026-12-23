@@ -1,8 +1,10 @@
 {
   "manifest_version": 3,
   "name": "Gesture FX",
-  "version": "0.3.0",
-  "description": "Hand-gesture video effects for calls and video chats: vanish, shadow clones, sparkle eyes, waterfall tears, power aura and more. Runs fully on-device.",
+  "version": "0.3.1",
+  "description": "Hand signs become live camera effects in browser video calls: vanish, clones, sparkle eyes and more. Runs on your device.",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "homepage_url": "https://yusufhasanaditta.github.io/gesture-fx/",
   "permissions": ["storage"],
   "action": { "default_popup": "popup.html", "default_title": "Gesture FX" },
   "content_scripts": [

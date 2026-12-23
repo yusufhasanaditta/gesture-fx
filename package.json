@@ -9,6 +9,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:ext": "node scripts/build-ext.mjs",
+    "build:store": "node scripts/build-ext.mjs && node scripts/build-store.mjs",
     "test": "vitest run"
   },
   "dependencies": {

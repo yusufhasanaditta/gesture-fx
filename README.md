@@ -71,6 +71,9 @@ If you turn effects on in the middle of a call, switch your camera off and on in
 ## Not yet: Zoom desktop app, Teams desktop and others
 Desktop apps don't go through Chrome, so they need the **virtual camera** (phase 3 in the plan).
 
+## Chrome Web Store
+`npm run build:store` makes the zip to upload. The listing text, privacy answers and steps are in [store/LISTING.md](store/LISTING.md), and the pictures are in [store/images/](store/images/).
+
 ## Development
 - Every push to `main` runs the tests, then updates the live demo and the extension zip.
 - `npm test` runs the unit tests (gesture gate, frame history, particles, empty-room check).

@@ -9,3 +9,4 @@ public/wasm/
 .env*
 .claude/
 .DS_Store
+dist-store/
