@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-ext/
+# downloaded by `npm run models`
+public/models/
+public/wasm/
+*.zip
+*.log
+.env*
+.claude/
+.DS_Store

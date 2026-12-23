@@ -1,0 +1,21 @@
+{
+  "name": "gesture-fx",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gesture-triggered video effects (vanish, shadow clones, anime effects) for video calls.",
+  "scripts": {
+    "models": "node scripts/fetch-models.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "build:ext": "node scripts/build-ext.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.21"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}

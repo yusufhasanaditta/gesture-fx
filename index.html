@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gesture FX — demo</title>
+  <link rel="stylesheet" href="/demo/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Gesture FX</h1>
+    <span id="status" class="pill">Camera off</span>
+    <span id="fps" class="muted"></span>
+  </header>
+
+  <main>
+    <section class="stage">
+      <video id="out" autoplay playsinline muted></video>
+      <div id="start-overlay">
+        <button id="start" class="primary">Start camera</button>
+        <p class="muted">Everything runs on your own device. No video is uploaded.</p>
+      </div>
+      <div id="hold" hidden>
+        <span id="hold-label"></span>
+        <div class="bar"><div id="hold-fill"></div></div>
+      </div>
+    </section>
+
+    <aside>
+      <h2>Gestures</h2>
+      <ul id="gestures"></ul>
+
+      <h2>Controls</h2>
+      <div class="controls">
+        <button id="bg">Save empty room (5 s to step out)</button>
+        <label class="toggle"><input type="checkbox" id="enabled" checked /> Effects on <kbd>Alt+Shift+G</kbd></label>
+        <label class="toggle"><input type="checkbox" id="mirror" checked /> Mirror preview</label>
+      </div>
+      <p id="bg-status" class="tip">For full invisibility: step out of the camera view for about 3 seconds. The empty room is saved automatically.</p>
+
+      <h2>Use it in calls</h2>
+      <p class="tip"><a href="https://yusufhasanaditta.github.io/gesture-fx/gesture-fx-extension.zip">Download the Chrome extension</a>, unzip it, open <kbd>chrome://extensions</kbd>, turn on Developer mode, click "Load unpacked" and pick the unzipped folder that contains <kbd>manifest.json</kbd>.</p>
+    </aside>
+  </main>
+
+  <script type="module" src="/demo/main.js"></script>
+</body>
+</html>

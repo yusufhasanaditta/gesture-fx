@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body { width: 280px; margin: 0; padding: 14px; font: 13px system-ui, sans-serif; background: #0d0f14; color: #e8ebf2; }
+    h1 { font-size: 15px; margin: 0 0 4px; }
+    .status { color: #8a93a6; font-size: 12px; margin-bottom: 12px; }
+    .status.on { color: #3ddc97; }
+    .status.warn { color: #ffb86b; }
+    label.switch { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #262c38; }
+    ul { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 4px; }
+    li { display: flex; align-items: center; gap: 8px; }
+    li span.e { width: 24px; font-size: 18px; text-align: center; }
+    li span.n { flex: 1; }
+    li small { color: #8a93a6; }
+    button { font: inherit; color: #e8ebf2; background: #262c38; border: 1px solid #333b4a; border-radius: 6px; padding: 3px 9px; cursor: pointer; }
+    button:hover { border-color: #7df9ff; }
+    .wide { width: 100%; padding: 7px; margin-top: 6px; }
+    .foot { color: #8a93a6; font-size: 11px; margin-top: 10px; line-height: 1.4; }
+  </style>
+</head>
+<body>
+  <h1>Gesture FX</h1>
+  <div id="status" class="status">Checking this tab…</div>
+  <label class="switch">Effects enabled <input type="checkbox" id="enabled" /></label>
+  <ul id="list"></ul>
+  <button id="bg" class="wide">Save empty room (5 s to step out)</button>
+  <div id="room" class="status" style="margin:8px 0 0"></div>
+  <div class="foot">For full invisibility, step out of the camera view for about 3 seconds once. The empty room is saved automatically. Do it again if you move the camera.<br>Kill switch in the call tab: <b>Alt+Shift+G</b>. If you turn effects on mid-call, switch camera off/on in the call to apply.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
